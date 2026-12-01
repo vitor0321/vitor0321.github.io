@@ -7,6 +7,8 @@
  
 * https://vitor0321.github.io/join-play-support.html
 
-* https://vitor0321.github.io/join-play-privacy-policy.html 
+* https://vitor0321.github.io/join-play-privacy-policy.html
+
+* https://vitor0321.github.io/join-play-account-deletion.html
 
 * https://vitor0321.github.io/terms-of-use.html
